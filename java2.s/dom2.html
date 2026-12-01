@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM |chai or code</title>
+    <style>
+        body{
+            background-color:grey;
+        }
+        .parent{
+          color: white;
+        }
+    </style>
+</head>
+<body>
+<div class="parent">
+    <div class="day">MON</div>
+    <div class="day">TUE</div>
+    <div class="day">WED</div>
+    <div class="day">THUR</div>
+</div>
+</body>
+<script>
+    const parent=document.querySelector('.parent')
+// console.log(parent);
+//      console.log(parent.children);
+// cconsole.log(parent.children[1].innerHTML);
+//      for (let i = 0; i < parent.children.length; i++) {console
+//         console.log(parent.children[i].innerHTML);
+// console.log(parent.firstElementChild);
+// console.log(parent.children[1]);
+// onsole.log(parent.lastElementChild);
+
+     //}
+     const dayOne=document.querySelector('.day')
+     console.log(dayOne);
+     console.log(dayOne.parentElement)
+     console.log(dayOne.nextElementSibling);
+     console.log("NODES:",parent.childNodes);
+</script>
+</html>

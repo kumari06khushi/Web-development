@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Code with khushi</h1>
+    <button id="stop">stop</button>
+</body>
+<script>
+    const sayKhushi=function(){
+        console.log("khushi")
+    }
+    const changeText=function(){
+        document.querySelector('h1').innerHTML="best js series"
+    }
+    setTimeout(changeText,3000)
+    const changeMe=setTimeout(changeText,3000)
+    document.querySelector('#stop').addEventListener('click',function(){
+        clearTimeout(changeMe)
+        console.log("STPPED")
+    })
+</script>
+</html>

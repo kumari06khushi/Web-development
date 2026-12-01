@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Html event</title>
+    <style>
+        body{
+            background-color: gray;
+        }
+    </style>
+</head>
+<body>
+<h2>Amazing image</h2>
+<div>
+    <ul id="image">
+        <li> <img id="mount" src="https://images.pexels.com/photos/32304900/pexels-photo-32304900/free-photo-of-scenic-view-of-cape-town-s-twelve-apostles.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="photoshop" srcset="" width="150px"height="150px"></li>
+        <li> <img id="flower" src="https://images.pexels.com/photos/8597551/pexels-photo-8597551.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="" srcset="" width="150px"height="150px"></li>
+        <li> <img id="ziraf" src="https://images.pexels.com/photos/4613309/pexels-photo-4613309.jpeg?auto=compress&cs=tinysrgb&w=600&lazy=load" alt="" srcset=""width="150px"height="150px"></li>
+        <li> <img id="owl" src="https://images.pexels.com/photos/53977/eagle-owl-raptor-falconry-owl-53977.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" srcset="" width="150px"height="150px"></li>
+    </ul>
+</div>
+</body>
+<script>
+   // document.getElementById('owl').onclick=function(){
+    //    alert("owl clicked")
+    //}
+    //type,timestamp,defaultprevent
+//target ,toElement,scrElement,currentTarget,
+//clientX,clientY,screenX,screenY
+//altkey,ctrKey,shiftkey,keycode
+// document.getElementById('mount').addEventListener('click',function(e){
+//    console.log("clicked inside the ul");
+// },false)
+
+// document.getElementById('owl').addEventListener('click',function(e){
+   //console.log(" owl clicked");
+  // e.stopPropagation()
+//},false)
+
+document.querySelector('#image').addEventListener
+('click',function(e){
+console.log(e.target.tagName)
+if(e.target.tagName ==='IMG'){
+    console.log(e.target.id)
+let removeIt=e.target.parentNode
+removeIt.remove()
+//removeIt.parentNode.removeChild(removeIt)
+}
+})
+</script>
+</html>
